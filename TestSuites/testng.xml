@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite parallel ="tests" name="Suite">// it can run the parallelly 
+<listeners>
+<listener class-name="TestComponets.Listener"/>
+</listeners>
+  <test thread-count="5" name="StanaloneTesting">
+    <classes>
+      <class name="Academy.StanaloneTest2"/>   
+    </classes>
+  </test> <!-- Test -->
+  <test thread-count="5" name="ErrorValidationTesting">
+    <classes>
+      <class name="Academy.ErrorValidation"/>
+    </classes>
+     </test> <!-- Test -->
+</suite> <!-- Suite -->
